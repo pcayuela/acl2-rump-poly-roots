@@ -22,6 +22,12 @@ except where the table says ACL2 only. Certify with `cert.pl <book>` from the
 directory of the books; books tagged `cert_param: (uses-acl2r)` are
 ACL2(r)-only, `(non-acl2r)` ACL2-only.
 
+## Lean 4 version
+
+A later, separate Lean 4 (Mathlib) version of these results is in
+[acl2-papers-lean4](https://github.com/pcayuela/acl2-papers-lean4),
+folder `PolyRoots/`. The ACL2 books here remain the reference for the talk.
+
 ## Development
 
 The books were developed with the AI coding agent Claude Code driving a live
